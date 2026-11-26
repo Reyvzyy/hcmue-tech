@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="vi"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<title>Sản phẩm – HCMUE TECH</title></head><body>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html">HCMUE <span>TECH</span></a>
+    <button class="menu-btn" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html" class="active">Sản phẩm</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+    <a class="cart" href="cart.html">Giỏ hàng <b id="cart-count">0</b></a>
+  </div>
+</header>
+<main class="container section">
+  <h1>Sản phẩm</h1>
+  <div class="filters">
+    <input type="search" id="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm">
+    <select id="category" aria-label="Lọc theo danh mục">
+      <option value="all">Tất cả danh mục</option>
+      <option value="cpu">CPU</option>
+      <option value="vga">Card đồ họa</option>
+      <option value="ram">RAM</option>
+      <option value="ssd">Ổ cứng SSD</option>
+      <option value="monitor">Màn hình</option>
+      <option value="accessory">Phụ kiện</option>
+    </select>
+  </div>
+  <div class="grid" id="product-list">
+      <article class="card" data-cat="cpu" data-name="CPU Intel Core i5-14400F">
+        <div class="thumb"><img src="images/cpuintelcore.jpg" alt="CPU Intel Core i5-14400F" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">CPU</span>
+          <h3>CPU Intel Core i5-14400F</h3>
+          <p class="price">4.590.000đ</p>
+          <button class="btn add" data-price="4590000" data-img="images/cpuintelcore.jpg" data-name="CPU Intel Core i5-14400F">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="vga" data-name="Card đồ họa RTX 4060 8GB">
+        <div class="thumb"><img src="images/rtx4060.jpg" alt="Card đồ họa RTX 4060 8GB" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Card đồ họa</span>
+          <h3>Card đồ họa RTX 4060 8GB</h3>
+          <p class="price">8.990.000đ</p>
+          <button class="btn add" data-price="8990000" data-img="images/rtx4060.jpg" data-name="Card đồ họa RTX 4060 8GB">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="ram" data-name="RAM DDR5 16GB 5600MHz">
+        <div class="thumb"><img src="images/ramddr5.jpg" alt="RAM DDR5 16GB 5600MHz" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">RAM</span>
+          <h3>RAM DDR5 16GB 5600MHz</h3>
+          <p class="price">1.390.000đ</p>
+          <button class="btn add" data-price="1390000" data-img="images/ramddr5.jpg" data-name="RAM DDR5 16GB 5600MHz">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="ssd" data-name="SSD NVMe 1TB Gen4">
+        <div class="thumb"><img src="images/ssdnvme.jpg" alt="SSD NVMe 1TB Gen4" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Ổ cứng SSD</span>
+          <h3>SSD NVMe 1TB Gen4</h3>
+          <p class="price">1.790.000đ</p>
+          <button class="btn add" data-price="1790000" data-img="images/ssdnvme.jpg" data-name="SSD NVMe 1TB Gen4">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="monitor" data-name="Màn hình 27 inch 165Hz">
+        <div class="thumb"><img src="images/manhinh27inch.jpg" alt="Màn hình 27 inch 165Hz" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Màn hình</span>
+          <h3>Màn hình 27 inch 165Hz</h3>
+          <p class="price">4.290.000đ</p>
+          <button class="btn add" data-price="4290000" data-img="images/manhinh27inch.jpg" data-name="Màn hình 27 inch 165Hz">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="accessory" data-name="Bàn phím cơ không dây">
+        <div class="thumb"><img src="images/banphimcokhongday.jpg" alt="Bàn phím cơ không dây" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Phụ kiện</span>
+          <h3>Bàn phím cơ không dây</h3>
+          <p class="price">990.000đ</p>
+          <button class="btn add" data-price="990000" data-img="images/banphimcokhongday.jpg" data-name="Bàn phím cơ không dây">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="accessory" data-name="Chuột gaming 26000 DPI">
+        <div class="thumb"><img src="images/chuotgaming.jpg" alt="Chuột gaming 26000 DPI" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Phụ kiện</span>
+          <h3>Chuột gaming 26000 DPI</h3>
+          <p class="price">590.000đ</p>
+          <button class="btn add" data-price="590000" data-img="images/chuotgaming.jpg" data-name="Chuột gaming 26000 DPI">Thêm vào giỏ</button>
+        </div>
+      </article>
+      <article class="card" data-cat="cpu" data-name="CPU AMD Ryzen 5 7600">
+        <div class="thumb"><img src="images/cpuamdryzen.jpg" alt="CPU AMD Ryzen 5 7600" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">CPU</span>
+          <h3>CPU AMD Ryzen 5 7600</h3>
+          <p class="price">5.290.000đ</p>
+          <button class="btn add" data-price="5290000" data-img="images/cpuamdryzen.jpg" data-name="CPU AMD Ryzen 5 7600">Thêm vào giỏ</button>
+        </div>
+      </article>
+  </div>
+  <p id="empty" class="empty" hidden>Không tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác.</p>
+</main>
+<footer class="site-footer">
+  <div class="container foot">
+    <div><strong>HCMUE TECH</strong><p>Linh kiện điện tử, linh kiện PC giá sinh viên. Ưu đãi riêng cho sinh viên HCMUE.</p></div>
+    <div><strong>Liên hệ</strong><p>123 Nguyễn Huệ, Q.1, TP.HCM<br>Hotline: 0900 000 000<br>Email: hello@hcmuetech.vn</p></div>
+    <div><strong>Giờ mở cửa</strong><p>Thứ 2 – Thứ 7: 8:00 – 21:00<br>Chủ nhật: 9:00 – 18:00</p></div>
+  </div>
+  <p class="copy">© 2026 HCMUE TECH. Bảo lưu mọi quyền.</p>
+</footer>
+<script src="js/main.js"></script></body></html>
